@@ -113,13 +113,60 @@ List of examples
 
 ### prelude
 
-Contains files that are used for...
+This folder contains files that are loaded right before your application source code:
+
+- `bootstrap.js`: Setup `pkg` env vars and patches `fs` module so you application can read files/modules inside snapshot filesystem. In case of `.node` files the `dlopen` method is patched to copy the file in a temporary directory and load it from there
+- `diagnostic.js`: When `DEBUG_PKG` env var is set adds some diagnostic logs
 
 ### lib
 
+#### bin
+
+Entrypoint of `pkg` cli
+
+#### common
+
+Utils methods to parse paths
+
+#### detector
+
+Does the babel parse of the files, it's used by walker to traverse the soruce code
+
+#### fabricator
+
+Creates the bytecode of source files
+
+#### follow
+
+Uses npm [resolve](https://www.npmjs.com/package/resolve) package to resolve modules paths
+
+#### help
+
+Prints `pkg` cli help message
+
+#### index
+
+Handles all the build setup
+
+#### mach-o
+
+Utils to sign and pathc mac-os executables
+
+#### packer
+
+Prepares the files needed by producer to create the binary
+
+#### producer
+
+Creates the binary output file
+
+#### refiner
+
+Converts files paths in snapshots paths and purges top directories
+
 #### walker
 
-Traverses the source code for your application and its dependencies looking for things like require()s
+Traverses the source code for your application and its dependencies looking for things like require()s and import
 
 ### test
 
