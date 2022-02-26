@@ -18,7 +18,7 @@ With this setup you will be able to test your customized version of pkg inside y
 
 ## How it works
 
-Pkg uses [pkg-fetch](https://github.com/vercel/pkg) to fetch or build required nodejs binaries based on the requested node version, arch and os.
+Pkg uses [pkg-fetch](https://github.com/vercel/pkg-fetch) to fetch or build required nodejs binaries based on the requested node version, arch and os.
 
 By defauilt it will look for nodejs binaries inside cache folder: `~/.pkg-cache/v<major>.<minor>/`. If you want you can use `PKG_IGNORE_TAG` and `PKG_CACHE_PATH` to customize the destination folder.
 
