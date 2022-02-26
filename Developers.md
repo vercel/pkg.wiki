@@ -29,7 +29,7 @@ Patches are needed to patch Node.js executable with a proxy around fs. This prox
 1. Your code will start faster, because all the work of parsing the JavaScript source and so forth is already done
 2. Code is protected as it doesn’t live in the clear in the binary
 
-Pkg traverses the source code for your application and its dependencies looking for things like require()s to prune code that isn’t used. This allows to optimize binaries size this process could go wrong, specially when something like TypeScript produces JavaScript that throws off pkg’s heuristics. In that case you have to intervene and list the files that should be included by hand in `pakckage.json` `pkg` settings (assets/scripts).
+Pkg traverses the source code for your application and its dependencies looking for things like `require()`s to prune code that isn’t used. This allows to optimize binaries size this process could go wrong, specially when something like TypeScript produces JavaScript that throws off pkg’s heuristics. In that case you have to intervene and list the files that should be included by hand in `pakckage.json` `pkg` settings (assets/scripts).
 
 ## Project structure
 
