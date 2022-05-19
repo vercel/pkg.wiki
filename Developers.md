@@ -130,7 +130,7 @@ Utils methods to parse paths
 
 #### detector
 
-Does the babel parse of the files, it's used by walker to traverse the soruce code
+Does the babel parse of the files, it's used by walker to traverse the source code
 
 #### fabricator
 
