@@ -150,7 +150,7 @@ Handles all the build setup
 
 #### mach-o
 
-Utils to sign and pathc mac-os executables
+Utils to sign and patch macOS executables
 
 #### packer
 
